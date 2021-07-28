@@ -39,3 +39,10 @@
   - Arduinoにも電源LEDがあるので未実装でも良さそう
 - 電解コンデンサ(100uF程度？）
   - OLEDのノイズを減らすもの。未実装でも動く
+- ピンソケット x4
+  - 15ピンの1列ピンソケット
+  - Arduino Nanoを直接基板につけず、ピンソケットを介して繋げることで再利用できるようにします。
+  - Arduino Nanoを2つ同時に搭載すると書き込みできないので、外せるようにした方が良いです。
+  - 40円 4個買うと良い https://www.aitendo.com/product/1797
+  - 40円 4個買うと良い https://akizukidenshi.com/catalog/g/gC-10102/
+  - 分割可能 40ピンで 80円なので2つ買うと良い https://akizukidenshi.com/catalog/g/gC-05779/
