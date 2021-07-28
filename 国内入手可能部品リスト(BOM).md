@@ -34,6 +34,7 @@
   - 2780円 https://akizukidenshi.com/catalog/g/gM-09059/
     - 純正は高いです
   - 750円 https://www.aitendo.com/product/10700
+  - 2個で999円 https://www.amazon.co.jp/dp/B081DY8Z24
 - LED, 抵抗(470Ω程度）
   - Arduinoにも電源LEDがあるので未実装でも良さそう
 - 電解コンデンサ(100uF程度？）
